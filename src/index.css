@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-panel: #F1F5F9;
+    --color-primary: #2563EB;
+    --color-secondary: #3B82F6;
+    --color-cta: #EA580C;
+    --color-text: #0F172A;
+    --color-muted: #64748B;
+    --color-border: #CBD5E1;
+    --color-hover: #E2E8F0;
+  }
+
+  .dark {
+    --color-bg: #0F172A;
+    --color-surface: #1E293B;
+    --color-panel: #0F172A;
+    --color-primary: #1E40AF;
+    --color-secondary: #3B82F6;
+    --color-cta: #F59E0B;
+    --color-text: #F8FAFC;
+    --color-muted: #94A3B8;
+    --color-border: #334155;
+    --color-hover: #334155;
+  }
+
+  body {
+    margin: 0;
+    overscroll-behavior: none;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
